@@ -1,0 +1,7 @@
+<resources>
+
+    <style
+        name="Theme._09AUTHFIRESTORE"
+        parent="Theme.AppCompat.Light.NoActionBar" />
+
+</resources>
